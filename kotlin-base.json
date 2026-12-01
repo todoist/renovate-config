@@ -14,7 +14,6 @@
       "matchPackageNames": [
         "/^com\\.todoist[.:]/",
         "!com.todoist:dateist-*",
-        "!com.todoist:filterist-*",
         "!com.todoist:filterist-definitions*",
         "!com.todoist:genui-*"
       ],
@@ -29,7 +28,6 @@
       "matchPackageNames": [
         "/^com\\.todoist[.:]/",
         "!com.todoist:dateist-*",
-        "!com.todoist:filterist-*",
         "!com.todoist:filterist-definitions*",
         "!com.todoist:genui-*"
       ],
